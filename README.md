@@ -5,6 +5,8 @@ A small loan EMI calculator built with React and Bootstrap. It has no build step
 **Live demo:** https://emi-calculator-liart-seven.vercel.app/
 **GitHub repository:** https://github.com/rajatkhurana08/EMI-Calculator
 
+![alt text](image.png)
+
 ## Features
 
 - Inputs for loan amount, annual interest rate and tenure (years or months)
