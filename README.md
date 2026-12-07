@@ -3,6 +3,7 @@
 A small loan EMI calculator built with React and Bootstrap. It has no build step: React is loaded in the browser from a CDN, so the project is plain static files.
 
 **Live demo:** https://emi-calculator-liart-seven.vercel.app/
+**GitHub repository:** https://github.com/rajatkhurana08/EMI-Calculator
 
 ## Features
 
