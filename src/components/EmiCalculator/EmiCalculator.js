@@ -6,9 +6,9 @@ import { computeEmi } from "../../lib/emi.js";
 import { validate } from "../../lib/validate.js";
 
 export default function EmiCalculator({
-  defaultAmount = "1000000",
-  defaultRate = "9.5",
-  defaultTenure = "5",
+  defaultAmount = "0",
+  defaultRate = "0",
+  defaultTenure = "0",
 }) {
   const initial = { amount: defaultAmount, rate: defaultRate, tenure: defaultTenure, unit: "years" };
 
