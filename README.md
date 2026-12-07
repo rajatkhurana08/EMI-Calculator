@@ -2,7 +2,7 @@
 
 A small loan EMI calculator built with React and Bootstrap. It has no build step: React is loaded in the browser from a CDN, so the project is plain static files.
 
-**Live demo:** https://YOUR-USERNAME.github.io/emi-calculator/
+**Live demo:** https://emi-calculator-liart-seven.vercel.app/
 
 ## Features
 
@@ -26,11 +26,11 @@ At a 0% rate the formula falls back to `P / n`.
 
 ## Validation rules
 
-| Field | Rule |
-| --- | --- |
-| Loan amount | 1,000 to 100,000,000 |
-| Interest rate | 0 to 40 (% per year) |
-| Tenure | Whole number, up to 40 years or 480 months |
+| Field         | Rule                                       |
+| ------------- | ------------------------------------------ |
+| Loan amount   | 1,000 to 100,000,000                       |
+| Interest rate | 0 to 40 (% per year)                       |
+| Tenure        | Whole number, up to 40 years or 480 months |
 
 ## Project structure
 
