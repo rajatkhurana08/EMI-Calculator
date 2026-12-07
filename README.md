@@ -93,6 +93,10 @@ The site is static, so any static host works. For GitHub Pages: push to GitHub, 
 - [Bootstrap 5.3](https://getbootstrap.com/), loaded from jsDelivr
 - Node's built-in test runner
 
+## Author
+
+E-Mail - rajatkhurana53@gmail.com | Connect Me on LinkedIn - https://www.linkedin.com/in/rajatkhurana08/ 
+
 ## License
 
 MIT
